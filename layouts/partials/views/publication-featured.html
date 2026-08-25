@@ -1,0 +1,31 @@
+{{ $item := .item }}
+{{ $is_preprint := false }}
+{{ with $item.Params.publication_types }}
+  {{ if in . "7" }}{{ $is_preprint = true }}{{ end }}
+{{ end }}
+<article class="publication-card">
+  <div class="publication-card-main">
+    <div class="publication-meta-row">
+      <span class="publication-year">{{ $item.Date.Format "2006" }}</span>
+      {{ if $is_preprint }}<span class="publication-status">Preprint / working paper</span>{{ else }}<span class="publication-status">Publication</span>{{ end }}
+    </div>
+    <h3><a href="{{ $item.RelPermalink }}">{{ $item.Title }}</a></h3>
+    {{ if $item.Params.authors }}
+    <div class="publication-authors">{{ partial "page_metadata_authors" $item }}</div>
+    {{ end }}
+    {{ with $item.Params.publication }}<div class="publication-venue">{{ . | markdownify }}</div>{{ end }}
+    <div class="publication-actions">
+      <a href="{{ $item.RelPermalink }}">Details <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      {{ with $item.Params.doi }}{{ if ne . "" }}<a href="https://doi.org/{{ . }}" target="_blank" rel="noopener">DOI</a>{{ end }}{{ end }}
+      {{ with $item.Params.url_pdf }}{{ if ne . "" }}<a href="{{ . }}" target="_blank" rel="noopener">PDF</a>{{ end }}{{ end }}
+      {{ with $item.Params.url_code }}{{ if ne . "" }}<a href="{{ . }}" target="_blank" rel="noopener">Code</a>{{ end }}{{ end }}
+    </div>
+  </div>
+  {{ $resource := ($item.Resources.ByType "image").GetMatch "*featured*" }}
+  {{ with $resource }}
+    {{ $image := .Fill "300x200 webp Smart" }}
+    <a class="publication-thumb" href="{{ $item.RelPermalink }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="" loading="lazy">
+    </a>
+  {{ end }}
+</article>

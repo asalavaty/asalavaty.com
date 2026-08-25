@@ -1,5 +1,5 @@
 ---
-bio: My research interests include Bioinformatics, Systems Biology, AI for Biomedicine, Graph-based Model Development, and Multi-omics Cancer Analysis.
+bio: Bioinformatician and systems biologist developing computational methods for single-cell, spatial and multi-omics cancer research.
 education:
   courses:
   - course: PhD in Bioinformatics
@@ -14,14 +14,15 @@ education:
 email: "abbas[.]salavaty[@]gmail[.]com"
 highlight_name: true
 interests:
-- Bioinformatics
+- Single-cell and Spatial Omics
+- Cancer Multi-omics
 - Systems Biology
-- Graph-based Model Development
-- Multi-omics Cancer Analysis
+- Computational Method Development
+- AI for Biomedicine
 organizations:
 - name: Peter MacCallum Cancer Centre
   url: https://www.petermac.org/
-role: Senior Bioinformatician <br /> (Senior Cancer Scientist)
+role: Senior Bioinformatician <br /> Senior Cancer Scientist
 social:
 - icon: envelope
   icon_pack: fas
@@ -34,13 +35,13 @@ social:
   link: https://x.com/mania_abbas
 - icon: graduation-cap
   icon_pack: fas
-  link: https://scholar.google.com/citations?user=XnTz9JIAAAAJ&hl=en&authuser=1
+  link: https://scholar.google.com/citations?user=XnTz9JIAAAAJ&hl=en
 - icon: researcherid
   icon_pack: ai
-  link: http://www.webofscience.com/wos/author/record/J-5695-2014
+  link: https://www.webofscience.com/wos/author/record/J-5695-2014
 - icon: pubmed
   icon_pack: ai
-  link: https://pubmed.ncbi.nlm.nih.gov/?term=Salavaty+A&cauthor_id=33205118
+  link: https://pubmed.ncbi.nlm.nih.gov/?term=Salavaty+A
 - icon: researchgate
   icon_pack: ai
   link: https://www.researchgate.net/profile/Adrian-Salavaty
@@ -57,8 +58,8 @@ superuser: true
 title: Adrian Salavaty
 ---
 
-<div style="text-align: justify">
-Adrian, born in 1993, earned his B.Sc. in Genetics from SCU in 2015. Following that, he pursued a Master of Biology-Biochemistry at the University of Kashan. He furthered his studies with a Ph.D. in Bioinformatics at the Australian Regenerative Medicine Institute (ARMI), Monash University, Melbourne. Subsequently, he joined the Children’s Cancer Institute Australia as a postdoctoral research officer and later worked as a senior bioinformatician at Audax. Currently, he serves as a Senior Bioinformatician at both the Bioinformatics Core and Shahneen Sandhu's lab at the Peter Mac Cancer Center. His research interests lie in Bioinformatics and Systems Biology, Graph-based Model Development, and Multi-omics Cancer Analysis. Adrian has a notable track record of developing multiple network analysis models and strategies for prioritizing candidate genes and proteins.
-</div>
+I am a bioinformatician and systems biologist working at the intersection of computational cancer biology, single-cell and spatial omics, network biology and method development. I currently work at Peter MacCallum Cancer Centre, where I contribute to translational cancer research and bioinformatics across complex omics datasets.
 
-{{< icon name="download" pack="fas" >}} Download my {{< staticref "uploads/CV.pdf" "newtab" >}}C.V.{{< /staticref >}}
+My research focuses on developing interpretable computational strategies that extract robust biological structure from high-dimensional data. I build and maintain open-source methods and software including CelliVerse, ClustoCell, ExIR and influential.
+
+{{< icon name="download" pack="fas" >}} {{< staticref "uploads/cv.pdf" "newtab" >}}Download CV{{< /staticref >}}

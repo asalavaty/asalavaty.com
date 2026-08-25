@@ -19,12 +19,15 @@ links:
   url: https://asalavaty.github.io/influential/
 summary: Identification and Classification of the Most Influential Nodes.
 tags:
+- Featured
 - R Package
 title: Influential R package
 url_code: "https://github.com/asalavaty/influential/blob/master/R/functions.R"
 url_pdf: ""
 url_slides: ""
 url_video: "https://youtube.com/playlist?list=PL38ZLo00h-YHu2SbnQ-lfh4iaIsMQ99Qj"
+
+show_date: false
 ---
 
 ## Overview

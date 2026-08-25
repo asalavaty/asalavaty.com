@@ -31,6 +31,7 @@ links:
   url: /widgets/ExIR_Demo.html
 summary: ExIR; a versatile one-stop model for the extraction, classification, and prioritization of candidate genes from experimental data.
 tags:
+- Featured
 - Graph-based Model
 - Machine Learning
 - Integrative Model
@@ -39,6 +40,8 @@ url_code: ""
 url_pdf: ""
 url_slides: ""
 url_video: ""
+
+show_date: false
 ---
 
 ## Overview

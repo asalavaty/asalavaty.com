@@ -1,41 +1,22 @@
 ---
-# An instance of the Contact widget.
-# Documentation: https://sourcethemes.com/academic/docs/page-builder/
 widget: contact
-
-# This file represents a page section.
 headless: true
-
-# Order that this section appears on the page.
-weight: 13
-
+active: true
+weight: 9
 title: Contact
-subtitle:
-
+subtitle: For scientific collaboration, methods, software or speaking enquiries.
 content:
-  # Automatically link email and phone or display as text?
   autolink: true
-  
-  # Email form provider
   form:
     provider: netlify
     netlify:
-      # Enable CAPTCHA challenge to reduce spam?
       captcha: true
-  
 design:
-  columns: '2'
+  columns: '1'
+  css_class: contact-modern
   background:
-    # Name of image in `assets/media/`.
-    image: Melbourne.jpeg
-    # Darken the image? Range 0-1 where 0 is transparent and 1 is opaque.
-    image_darken: 0.6
-    #  Options are `cover` (default), `contain`, or `actual` size.
-    image_size: cover
-    # Options include `left`, `center` (default), or `right`.
-    image_position: center
-    # Use a fun parallax-like fixed background effect on desktop? true/false
-    image_parallax: true
-    # Text color (true=light, false=dark, or remove for the dynamic theme color).
+    gradient_start: '#0B1020'
+    gradient_end: '#172554'
+    gradient_angle: 135
     text_color_light: true
 ---

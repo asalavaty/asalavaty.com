@@ -1,51 +1,38 @@
 # SITE SETUP
-# Guide: https://wowchemy.com/docs/getting-started/
-# Documentation: https://wowchemy.com/docs/
-# This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
 
 # Appearance
-
-theme: ocean
-day_night: false
-font: ''
+theme: adrian
+day_night: true
+font: native
 font_size: M
 
 # SEO
-
 site_type: Person
 local_business_type: ''
-org_name: 'RemOmics'
-description: 'Abbas (Adrian) Salavaty | Bioinformatician and Systems Biologist'
-twitter: 'https://twitter.com/mania_abbas'
+org_name: 'Peter MacCallum Cancer Centre'
+description: 'Adrian Salavaty is a bioinformatician and systems biologist developing computational methods and open-source software for single-cell, spatial and multi-omics cancer research.'
+twitter: 'https://x.com/mania_abbas'
 
-# Contact (edit or remove options as required)
-
+# Contact
 email: ""
 address:
   city: Melbourne
   region: VIC
   country: Australia
   country_code: AU
-office_hours:
-  - 'Monday-Friday 09:00 to 17:00'
+office_hours: []
 appointment_url: 'https://calendly.com/asalavaty'
 contact_links:
-  - icon: twitter
-    icon_pack: fab
-    name: DM Me
-    link: 'https://twitter.com/mania_abbas'
   - icon: linkedin
     icon_pack: fab
-    name: Get in Touch
-    link: 'https://www.linkedin.com/in/abbassalavaty/'
-  - icon: linkedin-in
+    name: Connect on LinkedIn
+    link: 'https://www.linkedin.com/in/asalavaty/'
+  - icon: github
     icon_pack: fab
-    name: Join Bioinformatics and Systems Biology Linkedin group
-    link: 'https://www.linkedin.com/groups/8443943/'
-
+    name: Explore my GitHub
+    link: 'https://github.com/asalavaty'
 
 # Site header
-
 main_menu:
   enable: true
   align: l
@@ -56,13 +43,11 @@ main_menu:
   highlight_active_link: true
 
 # Localization
-
 date_format: 'Jan 2, 2006'
 time_format: '3:04 PM'
 address_format: en-us
 
 # Site features
-
 highlight: true
 highlight_languages:
   - r

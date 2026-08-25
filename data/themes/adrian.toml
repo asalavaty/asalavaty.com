@@ -1,0 +1,26 @@
+# Adrian Salavaty custom theme for Wowchemy v5 / Hugo 0.96.
+# Drop-in and intentionally conservative so the current site can be modernised
+# without migrating the theme framework at the same time.
+name = "Adrian"
+light = true
+primary = "#4F46E5"
+link = "#4338CA"
+link_hover = "#312E81"
+link_decoration = "none"
+menu_primary = "#0B1020"
+menu_text = "#E5E7EB"
+menu_text_active = "#7DD3FC"
+menu_title = "#FFFFFF"
+home_section_odd = "#FFFFFF"
+home_section_even = "#F8FAFC"
+
+[dark]
+  background = "#070B14"
+  home_section_odd = "#0B1020"
+  home_section_even = "#0F172A"
+  link = "#A5B4FC"
+  link_hover = "#C4B5FD"
+  menu_primary = "#070B14"
+  menu_text = "#E5E7EB"
+  menu_text_active = "#67E8F9"
+  menu_title = "#FFFFFF"
