@@ -27,6 +27,7 @@ links:
   url: https://doi.org/10.1016/j.patter.2020.100052
 summary: Integrated Value of Influence; An Integrative Method for the Identification of the Most Influential Nodes within Networks.
 tags:
+- Featured
 - Graph-based Model
 title: IVI
 url_code: ""
