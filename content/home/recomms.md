@@ -12,7 +12,7 @@ design:
 <div class="testimonial-grid">
   <figure class="testimonial-card">
     <blockquote>“Adrian has a particularly strong skill set in the development of interactive applications using RShiny and similar tools, often exceeding my expectations around what is possible.”</blockquote>
-    <figcaption><strong>Joe Cursons</strong><span>Computational Biology Leader</span></figcaption>
+    <figcaption><strong>Joe Cursons</strong><span>Computational Biology Leader, Audax</span></figcaption>
   </figure>
   <figure class="testimonial-card">
     <blockquote>“He has single-handedly transformed my group’s approach to computational systems biology, written new algorithms and invented completely new systems approaches.”</blockquote>
@@ -20,7 +20,7 @@ design:
   </figure>
   <figure class="testimonial-card">
     <blockquote>“His outstanding analytical capabilities combined with innovative thinking places him in the top 1% of students.”</blockquote>
-    <figcaption><strong>Mirana Ramialison</strong><span>Associate Professor and Group Leader</span></figcaption>
+    <figcaption><strong>Mirana Ramialison</strong><span>Associate Professor and Group Leader, MCRI</span></figcaption>
   </figure>
 </div>
 <p class="testimonial-note">Excerpts shortened for the homepage. Full references can be provided when relevant.</p>
