@@ -25,7 +25,6 @@ tags:
 - Clustering
 - Marker Discovery
 - Cell Type Annotation
-- R Package
 title: ClustoCell
 url_code: "https://github.com/asalavaty/celliverse"
 url_pdf: ""
